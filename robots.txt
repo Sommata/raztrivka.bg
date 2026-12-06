@@ -1,0 +1,20 @@
+# https://help.superhosting.bg/robots-txt-seo.html
+
+# Пример за забрана на всички търсещи машини
+# да индексират цялото съдържание на сайта
+# User-Agent: *
+# Disallow: /
+
+# Пример за разрешаване на всички търсещи машини
+# да индексират цялото съдържание на сайта
+User-Agent: *
+Disallow:
+Disallow: /assets/
+Disallow: /errors/
+Disallow: /cgi-bin/
+# Disallow: /images/
+
+# Карта на сайта по изискване на Bing.com 
+# за инфо: https://www.bing.com/webmasters/help/webmasters-guidelines-30fba23a
+Sitemap: https://www.raztrivka.bg/sitemap.xml
+

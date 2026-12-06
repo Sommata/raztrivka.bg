@@ -1,0 +1,57 @@
+<div class="social-share-icons">
+	<a href="https://www.facebook.com/sharer/sharer.php?u=[CURRENT_URL]"
+	   target="_blank"
+	   title="Споделете във Facebook">
+		<img src="../pictures/cat.and.dir/01._Facebook.svg" alt="Facebook" />
+	</a>
+
+	<a href="https://www.instagram.com/termo.free.bg_profile"
+	   target="_blank"
+	   title="Вижте нашия Instagram профил">
+		<img src="../pictures/cat.and.dir/02._Instagram.svg" alt="Instagram" />
+	</a>
+	
+	<a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=[CURRENT_URL]&amp;title=[POST_TITLE]"
+	   target="_blank"
+	   title="Споделете в LinkedIn">
+		<img src="../pictures/cat.and.dir/03._LinkedIn.svg" alt="LinkedIn" />
+	</a>
+	
+	<a href="viber://forward?text=[POST_TITLE] [CURRENT_URL]"
+	   title="Споделете чрез Viber (Работи най-добре на мобилни устройства)">
+		<img src="../pictures/cat.and.dir/04._Viber.svg" alt="Viber" />
+	</a>
+
+	<a href="https://twitter.com/intent/tweet?text=[POST_TITLE]&amp;url=[CURRENT_URL]"
+	   target="_blank"
+	   title="Споделете в X (Twitter)">
+		<img src="../pictures/cat.and.dir/05._X.svg" alt="X (Twitter)" />
+	</a>
+
+	<a href="https://pinterest.com/pin/create/button/?url=[CURRENT_URL]&amp;media=[IMAGE_URL]&amp;description=[POST_TITLE]"
+	   target="_blank"
+	   title="Запазете в Pinterest">
+		<img src="../pictures/cat.and.dir/06._Pinterest.svg" alt="Pinterest" />
+	</a>
+
+	<a href="https://www.reddit.com/submit?url=[CURRENT_URL]&amp;title=[POST_TITLE]"
+	   target="_blank"
+	   title="Споделете в Reddit">
+		<img src="../pictures/cat.and.dir/07._Reddit.svg" alt="Reddit" />
+	</a>
+
+	<a href="https://www.snapchat.com/add/termo.free.bg_profile"
+	   target="_blank"
+	   title="Вижте нашия Snapchat профил">
+		<img src="../pictures/cat.and.dir/08._Snapchat.svg" alt="Snapchat" />
+	</a>
+	<a href="https://api.whatsapp.com/send?text=Видео за изграждане на топлоизолация: https://termo.free.bg/toploizolacia_izolacia_termoizolacia_youtube/" 
+		target="_blank"
+		title="Споделете чрез WhatsApp">
+    <img src="../pictures/cat.and.dir/09._WhatsApp.svg.svg" alt="WhatsApp" /> 
+	
+	<a href="mailto:glaven@example.com?cc=otdel_prodajbi@example.com&subject=Спешна%20поръчка%20за%20доставка&body=Моля,%20потвърдете%20наличността%20на%20артикул%20X%20и%20очакваната%20дата%20за%20изпращане.%0A%0AБлагодаря.">
+		Изпрати Заявка
+	</a>
+</a>
+</div>

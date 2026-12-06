@@ -1,0 +1,52 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "Raztrivka.bg - Професионални Масажи",
+  "image": "https://www.raztrivka.bg/images/logo.png", 
+  "@id": "https://www.raztrivka.bg",
+  "url": "https://www.raztrivka.bg",
+  "telephone": "+359XXXXXXXXX",
+  "priceRange": "$$",
+  "description": "Професионални масажи по домовете и офисите. Мобилни услуги за релаксация и възстановяване.",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "София",
+    "addressCountry": "BG"
+  },
+  "areaServed": [
+    {
+      "@type": "AdministrativeArea",
+      "name": "София"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Враца"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Монтана"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Масажни услуги",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Класически масаж"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Дълбокотъканен масаж"
+        }
+      }
+    ]
+  }
+}
+</script>
