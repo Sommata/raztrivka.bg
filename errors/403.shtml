@@ -146,9 +146,9 @@
 					<div id="footer">
 						<div class="inner" id="form_for_request">
 							<ul class="copyright">
-								<li>
+								<!-- <li>
 									<a href="https://bgchart.com/in/46576" target="_blank" rel="noopener noreferrer" class="button primary fit small" title="Кликни и гласувай за https://www.raztrivka.bg/ в БГ чарт! :)">Кликни за нас в . . . <img src="/images/BGchart.image/bgchart6.gif" style="vertical-align: middle" alt="Кликни, за да гласуваш за https://www.raztrivka.bg/ в сайт класацията БГ чарт!" title="Кликни, за да гласуваш за https://www.raztrivka.bg/ в сайт класацията БГ чарт!"></a>
-								</li>
+								</li> -->
 								<li>
 									<a href="https://www.bgtop.biz/in.php?site=1749578609" target="_blank" rel="noopener noreferrer" class="button primary fit small" title="Цъкни глас за https://www.raztrivka.bg/ в BGtop.biz. :)">Цъкни глас за нас . . . <img src="https://www.raztrivka.bg/images/Bgtop.biz.button/bgtop.biz_image4.gif" style="vertical-align: middle" alt="Цъкни глас за https://www.raztrivka.bg/ в BGtop.biz - Топ класация на бг сайтове." title="Цъкни глас за https://www.raztrivka.bg/ в BGtop.biz - Топ класация на бг сайтове."></a>	
 								</li>
